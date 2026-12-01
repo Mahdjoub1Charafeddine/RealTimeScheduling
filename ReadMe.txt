@@ -1,76 +1,101 @@
-# 🛠️ ESRORD Toolbox: Real-Time Scheduling Simulator V1.01
+================================================================================
+RT-Core: Standalone Real-Time Scheduling Simulator V2.0
+================================================================================
 
-Welcome to the **ESRORD Toolbox**, a powerful tool designed for simulating and analyzing real-time task scheduling algorithms within the MATLAB environment.
+Welcome to RT-Core, a standalone simulation and analysis engine for real-time
+task scheduling algorithms. Originally developed as a MATLAB-based scheduling
+toolbox, the project has evolved with a standalone execution port powered by
+C++ and Rust components so you can run simulations natively without requiring
+MATLAB.
 
----
+--------------------------------------------------------------------------------
+KEY ARCHITECTURE HIGHLIGHTS
+--------------------------------------------------------------------------------
+- Standalone Execution: Runs as an independent native application without a
+  MATLAB license or environment.
+- Hybrid Systems Stack: Combines C++ and Rust modules for high performance,
+  memory safety, and responsive real-time scheduling simulation.
+- Classic & Real-Time Algorithms: Supports scheduling techniques such as
+  Round Robin, Rate Monotonic (RM), and additional real-time scheduling modes.
 
-## Getting Started
+--------------------------------------------------------------------------------
+GETTING STARTED
+--------------------------------------------------------------------------------
+You can run RT-Core as a Standalone Native Application (C++ & Rust port) or
+use the MATLAB workflows depending on your setup.
 
-There are two primary ways to run the ESRORD Toolbox: **Installation** (for permanent use) and **Portable Execution** (for quick, non-permanent use).
+1. STANDALONE EXECUTION (C++ & Rust Port - Recommended)
+   Use this mode to run the simulator directly as an independent program
+   without MATLAB.
 
-### 1. Installation Method (Recommended)
+   Step 1 - Obtain or Build the Standalone Binary:
+   - Download the prebuilt standalone release package for your operating system,
+     or build the C++ / Rust project files according to your build setup.
 
-This method integrates the toolbox directly into your MATLAB environment, making it callable from any directory.
+   Step 2 - Launch the Application:
+   - Run the compiled standalone executable directly from your terminal or file
+     explorer:
+       ./rt_core
+     (On Windows, run rt_core.exe)
 
-1.  **Installation:**
-    * Open **MATLAB**.
-    * Navigate to the directory where you saved the ESRORD Toolbox file (e.g., the `.mlappinstall` or compressed file).
-    * Double-click the installation file or use the MATLAB command window to install it following the standard MATLAB procedures.
+   Step 3 - Configure Scheduling Parameters:
+   - Choose your target scheduling algorithm (e.g., Round Robin, Rate Monotonic).
+   - Specify the Number of Tasks and enter task attributes (such as execution
+     times, periods, and deadlines) following the on-screen prompts.
 
-2.  **Launching the Toolbox:**
-    * Once installed, you can launch the toolbox from **anywhere** within MATLAB by typing the following command in the **Command Window**:
-        ```
-        esrord
-        ```
+--------------------------------------------------------------------------------
 
-3.  **Initial Setup (GUI):**
-    * A graphical user interface (GUI) will appear.
-    * In the GUI, select the desired scheduling **Technique (Ordonnanceur)**, such as **Round Robin**, **Rate Monotonic (RM)**, or others available options.
-    * Enter the **Number of Tasks** you wish to simulate.
+2. MATLAB INSTALLATION METHOD
+   Use this mode if you are running the MATLAB integration package inside your
+   MATLAB workspace.
 
-4.  **Configuration (Command Line):**
-    * After the initial setup in the GUI, you must complete the parameter entry in the **MATLAB Command Window**.
-    * The GUI will prompt you or the toolbox will wait for your input to specify the remaining task parameters (e.g., execution times, periods, deadlines) as required by the chosen scheduling algorithm.
-    * *Follow the on-screen instructions that appear in the Command Window to finalize your simulation setup.*
+   Step 1 - Installation:
+   - Open MATLAB.
+   - Navigate to the directory containing the package file (such as
+     .mlappinstall or compressed archive).
+   - Install it via double-click or the MATLAB Command Window using standard
+     MATLAB installation procedures.
 
----
+   Step 2 - Launching the Tool:
+   - Type the launch command in the Command Window from any working directory:
+       rt_core
 
-### 2. Portable Execution Method
+   Step 3 - Initial Setup (GUI):
+   - Select the desired scheduling Technique (Ordonnanceur) such as Round Robin
+     or Rate Monotonic (RM).
+   - Enter the Number of Tasks to simulate.
 
-This method allows you to run the application directly from its main folder without a formal installation.
+   Step 4 - Configuration (Command Line):
+   - Complete task parameter entry (execution times, periods, deadlines) in the
+     MATLAB Command Window by following the displayed prompts.
 
-1.  **Accessing the Folder:**
-    * Open **MATLAB**.
-    * Navigate to the main directory of the portable toolbox:
-        ```
-        /path/to/ordonnanceur/esrord toolbox/
-        ```
-        (Make sure this directory is the current folder in your MATLAB session).
+--------------------------------------------------------------------------------
 
-2.  **Launching the Toolbox:**
-    * In the **MATLAB Command Window**, run the main application file:
-        ```
-        esrord.fig
-        ```
-    * *Note: This file contains the main graphical interface and will launch the application.*
+3. MATLAB PORTABLE EXECUTION METHOD
+   Use this mode to run the MATLAB version directly from its folder without
+   permanent installation.
 
-3.  **Initial Setup (GUI):**
-    * The GUI will appear.
-    * In the GUI, select the desired scheduling **Technique (Ordonnanceur)**, such as **Round Robin**, **Rate Monotonic (RM)**, or others available options.
-    * Enter the **Number of Tasks** you wish to simulate.
+   Step 1 - Accessing the Folder:
+   - Open MATLAB and set the current folder to the project directory:
+       /path/to/rt_core/
 
-4.  **Configuration (Command Line):**
-    * After the initial setup in the GUI, you must complete the parameter entry in the **MATLAB Command Window**.
-    * The GUI will prompt you or the toolbox will wait for your input to specify the remaining task parameters (e.g., execution times, periods, deadlines) as required by the chosen scheduling algorithm.
-    * *Follow the on-screen instructions that appear in the Command Window to finalize your simulation setup.*
+   Step 2 - Launching the Tool:
+   - Run the main interface file from the MATLAB Command Window:
+       rt_core.fig
 
----
+   Step 3 - Initial Setup & Configuration:
+   - Choose the scheduling Technique (Ordonnanceur) and Number of Tasks in the
+     GUI, then enter the remaining task parameters in the MATLAB Command Window
+     as prompted.
 
-##  Contact and Support
+--------------------------------------------------------------------------------
+CONTACT AND SUPPORT
+--------------------------------------------------------------------------------
+For bug reports, feature ideas, or questions about the standalone C++/Rust port
+or scheduling engine, reach out via:
 
-If you encounter any issues or have suggestions, please feel free to reach out!
-
-* **Developer:** [Mahdjoub Charaf Eddine]
-* **Email:** **[esrefmeliodas2@gmail.com]**
-* **Facebook:** **[esref_meliodas]**
-* **GitHub:** [https://github.com/Mahdjoub1Charafeddine/Matlab_RealTime_Scheduling.git]
+- Developer : Mahdjoub Charaf Eddine
+- Email     : mahdjoubcharafeddine01@gmail.com
+- Facebook  : esref_meliodas
+- GitHub    : https://github.com/Mahdjoub1Charafeddine/Matlab_RealTime_Scheduling.git
+================================================================================
