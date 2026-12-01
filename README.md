@@ -1,5 +1,6 @@
 <div align="center">
 
+<!-- تأكد من مطابقة اسم الصورة وحالة الأحرف داخل مجلد assets -->
 <img src="assets/rt-core-logo.jpg" alt="RT-Core Logo" width="220" />
 
 # RT-Core
@@ -24,17 +25,17 @@
 
 **RT-Core** originally began as a MATLAB real-time scheduling toolbox and has evolved into a **standalone native simulator (V2.0)** powered by **C++** and **Rust**. It provides both a fast native runtime and full compatibility with the original MATLAB workflows.
 
-* **University & Teaching Ready:** Built to support practical coursework and academic verification of real-time scheduling algorithms such as **Round Robin**, **Rate Monotonic (RM)**, and other classic scheduling strategies.
-* **Standalone Native Port (C++ & Rust):** Runs as an independent compiled executable with zero external runtime or MATLAB dependencies.
-* **Dual Environment Support:** Choose between the standalone C++/Rust binary or the MATLAB toolbox (installed or portable mode).
+- **University & Teaching Ready:** Built to support practical coursework and academic verification of real-time scheduling algorithms such as **Round Robin**, **Rate Monotonic (RM)**, and other classic scheduling strategies.
+- **Standalone Native Port (C++ & Rust):** Runs as an independent compiled executable with zero external runtime or MATLAB dependencies.
+- **Dual Environment Support:** Choose between the standalone C++/Rust binary or the MATLAB toolbox (installed or portable mode).
 
 ---
 
 ## Academic Use Cases
 
-* **Real-Time Systems & Control Courses:** Demonstrate periodic and aperiodic task scheduling, deadlines, and CPU utilization in university labs.
-* **Operating Systems Labs:** Compare preemptive and non-preemptive scheduling behaviors across different task sets.
-* **Student Projects & Research:** Rapidly benchmark scheduling parameters without proprietary software barriers.
+- **Real-Time Systems & Control Courses:** Demonstrate periodic and aperiodic task scheduling, deadlines, and CPU utilization in university labs.
+- **Operating Systems Labs:** Compare preemptive and non-preemptive scheduling behaviors across different task sets.
+- **Student Projects & Research:** Rapidly benchmark scheduling parameters without proprietary software barriers.
 
 ---
 
@@ -45,7 +46,7 @@
 Run **RT-Core** directly as an independent native application without MATLAB:
 
 1. **Obtain or Build the Standalone Binary:**
-   * Download the prebuilt standalone release binary for your operating system, or compile the C++ / Rust source files using your build setup.
+   - Download the prebuilt standalone release binary for your operating system, or compile the C++ / Rust source files using your build setup.
 
 2. **Launch the Simulator:**
    ```bash
