@@ -1,60 +1,105 @@
-# 🛠️ Boîte à outils ESRORD : Simulateur d'ordonnancement temps réel
-Bienvenue dans la **boîte à outils ESRORD**, un outil puissant conçu pour simuler et analyser les algorithmes d'ordonnancement de tâches temps réel dans l'environnement MATLAB.
+================================================================================
+RT-Core : Simulateur Autonome d'Ordonnancement Temps Réel V2.0
+================================================================================
 
----
-## Prise en main
-Il existe deux méthodes principales pour exécuter la boîte à outils ESRORD : **Installation** (pour une utilisation permanente) et **Exécution portable** (pour une utilisation rapide et non permanente).
-### 1. Méthode d'installation (recommandée)
-Cette méthode intègre la boîte à outils directement dans votre environnement MATLAB, ce qui la rend accessible depuis n'importe quel répertoire.
-1. **Installation** :
-* Ouvrez **MATLAB**.
-* Accédez au répertoire où vous avez enregistré le fichier de la boîte à outils ESRORD (par exemple, le fichier `.mlappinstall` ou le fichier compressé).
-* Double-cliquez sur le fichier d'installation ou utilisez la fenêtre de commande MATLAB pour l'installer en suivant la procédure standard de MATLAB.
-2. **Lancement de la boîte à outils :**
-* Une fois installée, vous pouvez lancer la boîte à outils depuis **n'importe où** dans MATLAB en saisissant la commande suivante dans la **fenêtre de commandes** :
-``
-esrord
-```
-3. **Configuration initiale (interface graphique) :**
-* Une interface graphique s'affiche.
-* Dans l'interface graphique, sélectionnez la **technique d'ordonnancement** souhaitée, telle que **Round Robin**, **Rate Monotonic (RM)** ou toute autre option disponible.
-* Saisissez le **nombre de tâches** à simuler.
-4. **Configuration (ligne de commande) :**
-* Après la configuration initiale dans l'interface graphique, vous devez compléter la saisie des paramètres dans la **fenêtre de commandes MATLAB**. L'interface graphique vous invitera à saisir les paramètres restants de la tâche (par exemple, les durées d'exécution, les périodes et les échéances) conformément à l'algorithme d'ordonnancement choisi, ou la boîte à outils attendra votre saisie.
-Suivez les instructions à l'écran qui s'affichent dans la fenêtre de commande pour finaliser la configuration de votre simulation.
----
+Bienvenue sur RT-Core, un moteur autonome de simulation et d'analyse pour les
+algorithmes d'ordonnancement de tâches en temps réel. Développé à l'origine
+comme une boîte à outils (Toolbox) sous MATLAB, le projet a évolué avec un
+portage autonome propulsé par des composants en C++ et Rust, vous permettant
+d'exécuter les simulations nativement sans nécessiter MATLAB.
 
-### 2. Méthode d'exécution portable
-Cette méthode vous permet d'exécuter l'application directement depuis son répertoire principal, sans installation.
-1. **Accès au dossier :**
-Ouvrez **MATLAB**.
-Accédez au répertoire principal de la boîte à outils portable :
-```
-/ordonnanceur/esrord toolbox/
-``
-(Assurez-vous que ce répertoire est le répertoire courant de votre session MATLAB).
-2. **Lancement de la boîte à outils :**
-* Dans la **fenêtre de commandes MATLAB**, exécutez le fichier principal de l'application :
-```
-esrord.fig
-```
-* *Remarque : Ce fichier contient l'interface graphique principale et lance l'application.*
-3. **Configuration initiale (interface graphique) :**
-* L'interface graphique s'affiche.
-* Dans l'interface graphique, sélectionnez la **technique d'ordonnancement** souhaitée, telle que **Round Robin**, **Rate Monotonic (RM)** ou toute autre option disponible.
-* Saisissez le **nombre de tâches** à simuler.
+--------------------------------------------------------------------------------
+POINTS CLÉS DE L'ARCHITECTURE
+--------------------------------------------------------------------------------
+- Exécution Autonome (Standalone) : Fonctionne comme une application native
+  indépendante sans licence ni environnement MATLAB.
+- Architecture Hybride : Combine des modules en C++ et Rust pour offrir de
+  hautes performances, une sécurité mémoire accrue et une simulation réactive.
+- Algorithmes Classiques et Temps Réel : Prend en charge des techniques telles
+  que Round Robin, Rate Monotonic (RM), ainsi que d'autres modes temps réel.
 
-4. **Configuration (ligne de commande) :**
-* Après la configuration initiale dans l'interface graphique, vous devez saisir les paramètres dans la **fenêtre de commandes MATLAB**.
-* L'interface graphique vous invitera à saisir les paramètres restants des tâches (par exemple, les durées d'exécution, les périodes, les échéances) conformément à l'algorithme d'ordonnancement choisi. Suivez les instructions à l'écran qui s'affichent dans la fenêtre de commande pour finaliser la configuration de votre simulation.
+--------------------------------------------------------------------------------
+DÉMARRAGE RAPIDE
+--------------------------------------------------------------------------------
+Vous pouvez exécuter RT-Core en tant qu'application native autonome (portage
+C++ & Rust) ou utiliser les méthodes MATLAB selon votre configuration.
 
----
+1. EXÉCUTION AUTONOME (Portage C++ & Rust - Recommandé)
+   Utilisez ce mode pour lancer le simulateur directement comme un programme
+   indépendant sans MATLAB.
 
-## Contact et assistance
+   Étape 1 - Obtenir ou compiler le binaire autonome :
+   - Téléchargez le package exécutable précompilé pour votre système
+     d'exploitation, ou compilez les fichiers sources C++ / Rust selon votre
+     configuration.
 
-Si vous rencontrez des problèmes ou avez des suggestions, n'hésitez pas à nous contacter !
+   Étape 2 - Lancer l'application :
+   - Exécutez directement le fichier binaire depuis votre terminal ou votre
+     explorateur de fichiers :
+       ./rt_core
+     (Sous Windows, lancez rt_core.exe)
 
-* **Développeur :** [Mahdjoub Charaf Eddine]
-* **Courriel :**[esrefmeliodas2@gmail.com]*
-* **Facebook :**[esref_meliodas]**
-* **GitHub :** [https://github.com/Mahdjoub1Charafeddine/Matlab_RealTime_Scheduling.git]
+   Étape 3 - Configurer les paramètres d'ordonnancement :
+   - Choisissez l'algorithme cible (ex. : Round Robin, Rate Monotonic).
+   - Spécifiez le nombre de tâches (Number of Tasks) et saisissez leurs
+     attributs (temps d'exécution, périodes, échéances) en suivant les
+     instructions à l'écran.
+
+--------------------------------------------------------------------------------
+
+2. MÉTHODE D'INSTALLATION SOUS MATLAB
+   Utilisez ce mode si vous exécutez l'intégration MATLAB dans votre espace de
+   travail MATLAB.
+
+   Étape 1 - Installation :
+   - Ouvrez MATLAB.
+   - Accédez au répertoire contenant le fichier d'installation (ex. :
+     .mlappinstall ou archive compressée).
+   - Installez-le par double-clic ou via la fenêtre de commande MATLAB selon
+     la procédure standard.
+
+   Étape 2 - Lancement de l'outil :
+   - Tapez la commande suivante dans la Command Window depuis n'importe quel
+     répertoire :
+       rt_core
+
+   Étape 3 - Configuration initiale (Interface Graphique - GUI) :
+   - Sélectionnez la technique d'ordonnancement souhaitée (ex. : Round Robin ou
+     Rate Monotonic (RM)).
+   - Entrez le nombre de tâches à simuler.
+
+   Étape 4 - Configuration des paramètres (Ligne de commande) :
+   - Complétez la saisie des paramètres des tâches (temps d'exécution, périodes,
+     échéances) dans la Command Window de MATLAB en suivant les instructions.
+
+--------------------------------------------------------------------------------
+
+3. MÉTHODE D'EXÉCUTION PORTABLE SOUS MATLAB
+   Utilisez ce mode pour exécuter la version MATLAB directement depuis son
+   dossier sans installation permanente.
+
+   Étape 1 - Accès au dossier :
+   - Ouvrez MATLAB et définissez le dossier courant sur le répertoire du
+     projet :
+       /chemin/vers/rt_core/
+
+   Étape 2 - Lancement de l'outil :
+   - Exécutez le fichier principal de l'interface dans la Command Window :
+       rt_core.fig
+
+   Étape 3 - Configuration initiale et paramètres :
+   - Choisissez la technique d'ordonnancement et le nombre de tâches dans
+     l'interface graphique, puis saisissez les paramètres restants dans la
+     Command Window de MATLAB.
+
+--------------------------------------------------------------------------------
+CONTACT ET SUPPORT
+--------------------------------------------------------------------------------
+Pour signaler un bug, proposer une amélioration ou poser une question sur le
+portage autonome C++/Rust ou le moteur d'ordonnancement :
+
+- Développeur : Mahdjoub Charaf Eddine
+- Email       : mahdjoubcharafeddine01@gmail.com
+- Facebook    : esref_meliodas
+- GitHub      : https://github.com/Mahdjoub1Charafeddine/Matlab_RealTime_Scheduling.git
+================================================================================
