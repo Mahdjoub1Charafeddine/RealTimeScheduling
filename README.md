@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- ضع صورة الشعار داخل مجلد assets بنفس الاسم أو عدّل المسار -->
-<img src="assets/rt-core-logo.png" alt="RT-Core Logo" width="220" />
+<img src="assets/rt-core-logo.jpg" alt="RT-Core Logo" width="220" />
 
 # RT-Core
 
