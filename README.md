@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- تأكد من مطابقة اسم الصورة وحالة الأحرف داخل مجلد assets -->
-<img src="assets/rt-core-logo.jpg" alt="RT-Core Logo" width="220" />
+
+<img src="assets/rt-core-logo.jpg" alt="RT-Core Logo" width="400" />
 
 # RT-Core
 
