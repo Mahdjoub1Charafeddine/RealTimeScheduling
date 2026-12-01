@@ -21,33 +21,63 @@
 
 ---
 
-## Overview & Key Features
+## Repository Contents (What's Included)
 
-**RT-Core** originally began as a MATLAB real-time scheduling toolbox and has evolved into a **standalone native simulator (V2.0)** powered by **C++** and **Rust**. It provides both a fast native runtime and full compatibility with the original MATLAB workflows.
+This repository includes both the **standalone C++ & Rust installer** and the **original MATLAB toolbox files**:
 
-- **University & Teaching Ready:** Built to support practical coursework and academic verification of real-time scheduling algorithms such as **Round Robin**, **Rate Monotonic (RM)**, and other classic scheduling strategies.
-- **Standalone Native Port (C++ & Rust):** Runs as an independent compiled executable with zero external runtime or MATLAB dependencies.
-- **Dual Environment Support:** Choose between the standalone C++/Rust binary or the MATLAB toolbox (installed or portable mode).
+* `Ordonnanceur_SetupVfinall.exe` — Standalone Windows installer for the **RT-Core** application (built with **C++** and **Rust** components) to run without MATLAB.
+* `esrord toolbox/` — Files for installing and integrating the scheduling toolbox into **MATLAB**.
+* `esrord Portable/` — Portable **MATLAB** version that can be run directly from its folder without formal installation.
+* `assets/` — Visual assets and branding resources (such as the project logo).
+* `README.md`, `ReadMe.txt`, `LISEZMOI.txt` — Project documentation and notes.
 
 ---
 
 ## Academic Use Cases
 
-- **Real-Time Systems & Control Courses:** Demonstrate periodic and aperiodic task scheduling, deadlines, and CPU utilization in university labs.
-- **Operating Systems Labs:** Compare preemptive and non-preemptive scheduling behaviors across different task sets.
-- **Student Projects & Research:** Rapidly benchmark scheduling parameters without proprietary software barriers.
+* **Real-Time Systems & Control Courses:** Demonstrate periodic and aperiodic task scheduling, deadlines, and CPU utilization in university labs.
+* **Operating Systems Labs:** Compare scheduling algorithms (such as **Round Robin** and **Rate Monotonic (RM)**) across different task sets.
+* **Student Projects & Research:** Experiment with scheduling parameters without needing a MATLAB environment when using the standalone installer.
 
 ---
 
-## Getting Started
+## Installation & Getting Started
 
-### 1. Standalone Execution (C++ & Rust Port — Recommended)
+### 1. Standalone Windows Setup (`Ordonnanceur_SetupVfinall.exe` — Recommended)
 
-Run **RT-Core** directly as an independent native application without MATLAB:
+Use this installer to set up **RT-Core** as a standalone program without MATLAB:
 
-1. **Obtain or Build the Standalone Binary:**
-   - Download the prebuilt standalone release binary for your operating system, or compile the C++ / Rust source files using your build setup.
+1. **Run the Installer:** Download or locate `Ordonnanceur_SetupVfinall.exe` in the repository and double-click it to start the installation wizard.
+2. **Follow Setup Prompts:** Choose your installation directory and complete the setup steps on screen.
+3. **Launch & Configure:** Open the installed **RT-Core** application from your Start Menu or installation folder, select the scheduling algorithm (e.g., **Round Robin**, **Rate Monotonic (RM)**), enter the **Number of Tasks**, and provide task parameters (execution times, periods, deadlines) as prompted.
 
-2. **Launch the Simulator:**
-   ```bash
-   ./rt_core
+---
+
+### 2. MATLAB Toolbox Installation (`esrord toolbox/`)
+
+Use this method if you want to install the toolbox inside **MATLAB**:
+
+1. **Open MATLAB:** Launch **MATLAB** and navigate to the `esrord toolbox` folder.
+2. **Install the Toolbox:** Open or install the toolbox package file following standard MATLAB toolbox installation steps.
+3. **Launch & Configure:** Run the toolbox command in the **MATLAB Command Window**, choose the scheduling **Technique (Ordonnanceur)** and **Number of Tasks** in the GUI, then enter the remaining task parameters in the **MATLAB Command Window**.
+
+---
+
+### 3. MATLAB Portable Execution (`esrord Portable/`)
+
+Use this method to run the portable **MATLAB** version directly without permanent installation:
+
+1. **Set Current Folder in MATLAB:** Open **MATLAB** and set the current working directory to the `esrord Portable` folder.
+2. **Launch the Interface:** Run the main `.fig` interface file from the **MATLAB Command Window**.
+3. **Configure Parameters:** Select the scheduling **Technique (Ordonnanceur)** and **Number of Tasks** in the GUI, then enter task parameters (execution times, periods, deadlines) in the **MATLAB Command Window** as prompted.
+
+---
+
+## Contact & Support
+
+For academic collaboration, bug reports, feature suggestions, or questions regarding **RT-Core**:
+
+* **Developer:** Mahdjoub Charaf Eddine
+* **Email:** `mahdjoubcharafeddine01@gmail.com`
+* **Facebook:** `esref_meliodas`
+* **GitHub:** `https://github.com/Mahdjoub1Charafeddine/Matlab_RealTime_Scheduling.git`
